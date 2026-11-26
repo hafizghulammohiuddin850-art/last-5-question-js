@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+    
+    align-items: center;
+    font-family: Arial, sans-serif;
+
+    background:
+        radial-gradient(circle at top left, #393078, transparent 40%),
+        radial-gradient(circle at bottom right, #44247b, transparent 40%),
+        #101426;
+}
+
+#message {
+    color: #A6ADC5;
+    font-size: 17px;
+    line-height: 1.6;
+}
+h1 {
+    color: white;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+
+/* h1 {
+    color: #A99EFF;
+} */
+
+ul {
+    padding: 0;
+    list-style: none;
+}
+
+li {
+    margin: 15px 0;
+    padding: 15px;
+    background: #1B2138;
+    border-radius: 8px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #A99EFF;
+}

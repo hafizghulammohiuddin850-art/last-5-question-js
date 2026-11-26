@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mobile Store Inventory</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<!-- bg-dark = Dark background
+     text-light = Light text -->
+
+<body class="bg-dark text-light">
+
+    <div class="container py-5">
+
+        <!-- text-center = Center heading
+             text-info = Cyan color
+             mb-4 = Bottom margin -->
+        <h1 class="text-center text-info mb-5">
+            Mobile Store Inventory
+        </h1>
+
+        <!-- card = Bootstrap card
+             bg-secondary = Grey background
+             mx-auto = Center card
+             shadow = Shadow effect -->
+        <div class="card bg-secondary text-light mx-auto shadow" style="max-width: 600px;">
+
+            <!-- Card Header -->
+            <div class="card-header bg-info text-dark text-center">
+                <h4 class="mb-0">📱 Mobile Inventory</h4>
+            </div>
+
+            <div class="card-body p-4">
+
+                <h5 class="mb-3">Available Mobiles</h5>
+
+                <!-- Mobile list -->
+                <ul class="list-group mb-4" id="mobileList">
+                </ul>
+
+                <!-- Total Mobiles -->
+                <p class="card-text fs-5" id="total"></p>
+
+                <!-- Out of Stock -->
+                <p class="card-text fs-5 text-warning" id="outStock"></p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="mobile.js"></script>
+
+</body>
+
+</html>

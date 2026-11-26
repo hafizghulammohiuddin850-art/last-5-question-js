@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Attendance System</title>
+
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<!-- bg-dark = background-color: dark;
+     text-light = color: white/light; -->
+
+<body class="bg-dark text-light">
+
+    <!-- container = content ko center mein rakhta hai
+         py-5 = padding-top aur padding-bottom: 3rem -->
+    <div class="container py-5">
+
+        <!-- text-center = text-align: center;
+             text-info = cyan color;
+             mb-5 = margin-bottom: 3rem; -->
+        <h1 class="text-center text-info mb-5">
+            Student Attendance System
+        </h1>
+
+        <!-- card = Bootstrap card component;
+             bg-secondary = grey background;
+             text-light = light text color;
+             mx-auto = margin-left/right: auto;
+             shadow = box-shadow;
+             style max-width = maximum width 600px -->
+        <div class="card bg-secondary text-light mx-auto shadow" style="max-width: 600px;">
+
+            <!-- card-header = card ka header section;
+                 text-center = text center;
+                 bg-info = cyan background;
+                 text-dark = dark text color -->
+            <div class="card-header text-center bg-info text-dark">
+
+                <!-- mb-0 = margin-bottom: 0 -->
+                <h4 class="mb-0">Student List</h4>
+
+            </div>
+
+            <!-- list-group = Bootstrap list component;
+                 list-group-flush = list ke outer borders aur rounded corners remove karta hai -->
+            <ul class="list-group list-group-flush" id="student">
+            </ul>
+
+            <p id="total" class="text-center my-3"  ></p>
+
+        </div>
+
+    </div>
+
+    <!-- External JavaScript file -->
+    <script src="attend.js"></script>
+
+</body>
+
+</html>

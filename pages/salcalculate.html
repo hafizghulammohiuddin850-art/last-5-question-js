@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Employee Salary Calculator</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<!-- bg-dark = Dark background
+     text-light = Light text -->
+
+<body class="bg-dark text-light">
+
+    <div class="container py-5">
+
+        <!-- text-center = Center heading
+             text-info = Cyan color
+             mb-4 = Bottom margin -->
+        <h1 class="text-center text-info mb-5">
+            Employee Salary Calculator
+        </h1>
+
+        <!-- card = Bootstrap card
+             bg-secondary = Grey background
+             mx-auto = Center card
+             shadow = Shadow effect -->
+        <div class="card bg-secondary text-light mx-auto shadow" style="max-width: 600px;">
+
+            <!-- Card Header -->
+            <div class="card-header bg-info text-dark text-center">
+                <h4 class="mb-0">🏢 Employee Salary Slip</h4>
+            </div>
+
+            <div class="card-body p-4">
+
+                <h5 class="text-center mb-4">
+                    Salary Details
+                </h5>
+
+                <!-- Employee Name -->
+                <div class="d-flex justify-content-between border-bottom pb-3 mb-3">
+                    <span>Employee Name:</span>
+                    <strong id="empName"></strong>
+                </div>
+
+                <!-- Basic Salary -->
+                <div class="d-flex justify-content-between border-bottom pb-3 mb-3">
+                    <span>Basic Salary:</span>
+                    <strong id="salary"></strong>
+                </div>
+
+                <!-- Bonus -->
+                <div class="d-flex justify-content-between border-bottom pb-3 mb-3">
+                    <span>Bonus:</span>
+                    <strong id="bonus"></strong>
+                </div>
+
+                <!-- Final Salary -->
+                <div class="d-flex justify-content-between bg-dark p-3 rounded">
+                    <strong>Final Salary:</strong>
+                    <strong class="text-info fs-5" id="final"></strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="salcalculate.js"></script>
+
+</body>
+
+</html>

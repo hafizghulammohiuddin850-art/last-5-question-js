@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Order Amount Calculator</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-dark text-light">
+
+    <div class="container py-5">
+
+        <!-- Main Heading -->
+        <h1 class="text-center text-info mb-5">
+            Order Amount Calculator
+        </h1>
+
+        <!-- Main Card -->
+        <div class="card bg-secondary text-light mx-auto shadow-lg" style="max-width: 550px;">
+
+            <!-- Card Header -->
+            <div class="card-header text-center bg-info text-dark py-3">
+                <h4 class="mb-0">📦 Delivery Charges System</h4>
+            </div>
+
+            <!-- Card Body -->
+            <div class="card-body p-4">
+
+                <p class="text-center mb-4">
+                    Your Order Summary
+                </p>
+
+                <!-- Order Amount -->
+                <div class="d-flex justify-content-between border-bottom pb-3 mb-3">
+                    <span>Order Amount:</span>
+                    <strong id="order"></strong>
+                </div>
+
+                <!-- Delivery Charges -->
+                <div class="d-flex justify-content-between border-bottom pb-3 mb-3">
+                    <span>Delivery Charges:</span>
+                    <strong id="delchar"></strong>
+                </div>
+
+                <!-- Final Amount -->
+                <div class="d-flex justify-content-between bg-dark p-3 rounded">
+                    <strong>Final Amount:</strong>
+                    <strong class="text-info" id="final"></strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="delivery.js"></script>
+
+</body>
+
+</html>
